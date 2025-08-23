@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
 
 * {
@@ -26,7 +25,7 @@ a { text-decoration: none; }
   max-width: 1200px;
   margin: auto;
 }
-.prim { color: #c7a17a; }
+.prim { color: #c7a17a; text-align: center; }
 
 #header {
   position: fixed;
@@ -120,27 +119,109 @@ a { text-decoration: none; }
   width: 100%;
   border-radius: 15px;
   object-fit: cover;
-  
 }
-.text {
-  flex: 1;
+.text { flex: 1; }
+
+.fa-solid.fa-server { margin-left: 10px; }
+
+.about:hover { transform: scale(1.1); }
+
+h2 { color: #f1f1f1; }
+p  { color: #fcfcfc; font-family: "Open Sans", sans-serif; }
+.about { margin-right: 80px; }
+
+/* CONTACT */
+#content {
+  background-color: #002fff;
+}
+#content .row {
+  display: flex;
+  justify-content: right;
+  margin: 50px;
+  height: auto;
+}
+#content .row .content-content {
+  background-color: #f1f1f1;
+  padding: 25px;
+  border: 2px solid #333;  
+  border-radius: 10px;
+  display: inline-block;
+  height: auto;
+  justify-content: right;
+}
+#content .row .content-content h3 {
+  font-size: 26px;
+  text-transform: uppercase;
+  font-weight: 500;
 }
 
-/* Fix Font Awesome */
-.fa-solid.fa-server {
-  margin-left: 10px;
+/* Responsive */
+@media (max-width: 768px) {
+  body { font-size: 14px; }
+  .container { width: 100%; padding: 10px; }
+  .card { flex-direction: column; text-align: center; }
+  #header .navbar ul { flex-direction: column; gap: 10px; }
 }
-#h1,#h3{
-  color: #1f2226;
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  body { font-size: 16px; }
+  .container { width: 90%; margin: auto; }
 }
-.about:hover {
-  transform: scale(1.1);}
-H2{
-    color: #f1f1f1;
-  }
-  P{
-    color: #f1f1f1;
-  }
-  .about{
-    margin-right:  80px;
-  }
+
+@media (min-width: 1025px) {
+  body { font-size: 18px; }
+  .container { width: 80%; margin: auto; }
+}
+#content {
+  position: relative;
+  height: 100vh; /* طول الشاشة */
+  overflow: hidden;
+}
+
+#content-bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0; /* الخلفية */
+}
+
+/* محتوى الفورم فوق الفيديو */
+.content-overlay {
+  position: relative;
+  z-index: 1; /* فوق الفيديو */
+  text-align: center;
+  padding: 50px;
+  color: #fff; /* النصوص تظهر بلون أبيض */
+}
+
+/* صندوق الفورم كله شفاف */
+.content-content {
+  background-color: rgba(255, 255, 255, 0.0); /* شفاف تماما */
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* الحقول نفسها واضحة */
+.content-content input,
+.content-content textarea {
+  background-color: rgba(255, 255, 255, 0.9); /* شبه أبيض */
+  border: 1px solid #333;
+  border-radius: 5px;
+  padding: 10px;
+  width: 100%;
+  margin: 10px 0;
+  color: #000; /* لون النص داخل الحقول */
+  font-size: 16px;
+}
+
+/* جعل النصوص في الفورم واضحة */
+.content-overlay h1,
+.content-overlay h3,
+.content-overlay p {
+  color: #fff;
+}
+
