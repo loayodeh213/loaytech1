@@ -216,6 +216,7 @@ p  { color: #000000; font-family: "Open Sans", sans-serif; }
   margin: 10px 0;
   color: #000; /* لون النص داخل الحقول */
   font-size: 16px;
+margin: 15px;
 }
 
 /* جعل النصوص في الفورم واضحة */
@@ -226,4 +227,72 @@ p  { color: #000000; font-family: "Open Sans", sans-serif; }
 }
 .color{
  color: orange;
+}
+.content-content {
+  position: relative;  /* عشان عناصره تكون فوق الخلفية */
+  z-index: 1;
+  background-color: rgba(255, 255, 255, 0.0); /* شفافية الخلفية */
+  padding: 20px;
+}
+
+.btn-submit {
+  display: inline-block;
+  background-color: #c7a17a;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  z-index: 2;       /* أهم حاجة فوق الفيديو */
+  position: relative;
+}
+
+.btn-submit:hover {
+  background-color: #a37c5f;
+  transform: scale(1.05);
+}
+.map{
+width: 50%;
+height: 50%;
+padding-right: 200px;}
+.footer.fottertop.row.col{
+  padding: 6rem 0;
+}
+#footer {
+  background: url(content.jpg);
+  color: #fbfbfb;
+  padding: 4rem 0;
+}
+
+#footer .fottertop {
+  display: flex;              /* مهم: خلي العناصر صف واحد */
+  justify-content: space-between;
+  gap: 30px;                  /* مسافة بين الكولمنز */
+  flex-wrap: wrap;            /* عشان بالموبايل ينزلوا تحت بعض */
+}
+
+#footer .col {
+  flex: 1;                    /* يخلي كل col ياخد نفس المساحة */
+  min-width: 200px;           /* ما يصير صغير كثير */
+}
+
+#footer h3 {
+  margin-bottom: 1rem;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+#footer ul li {
+  margin-bottom: 10px;
+}
+
+#footer ul li a {
+  color: #fff;
+  transition: 0.3s;
+}
+
+#footer ul li a:hover {
+  color: orange;
 }
