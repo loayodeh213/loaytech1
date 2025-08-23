@@ -126,8 +126,8 @@ a { text-decoration: none; }
 
 .about:hover { transform: scale(1.1); }
 
-h2 { color: #f1f1f1; }
-p  { color: #fcfcfc; font-family: "Open Sans", sans-serif; }
+h2 { color: #000000; }
+p  { color: #000000; font-family: "Open Sans", sans-serif; }
 .about { margin-right: 80px; }
 
 /* CONTACT */
@@ -224,4 +224,6 @@ p  { color: #fcfcfc; font-family: "Open Sans", sans-serif; }
 .content-overlay p {
   color: #fff;
 }
-
+.color{
+ color: orange;
+}
